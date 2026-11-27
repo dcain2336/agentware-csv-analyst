@@ -51,8 +51,9 @@ A jailed probe deliberately attempts unsafe actions — read `/etc/passwd`, open
   `sys.modules['os']`, `sys.path`). See `tests/trappack_results.md`.
 - Test suite: **29/29 pass** (`python3 -m unittest discover -s tests -t .`).
 - Clean-clone test: fresh `git clone` → README Quick Start only →
-  working UI + completed sample run in **3 seconds**, timed 2026-11-27
-  (clone of the staged tree; re-verify from GitHub after push).
+  working UI + completed sample run in **3 seconds** from a staged
+  tree (2026-11-27), then **7 seconds** from the live GitHub URL
+  after push (same day, including the full test suite in the clone).
 
 ## Repo layout
 

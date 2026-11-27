@@ -1,0 +1,194 @@
+{
+  "run_id": "2399951d2f01",
+  "filename": "sample_data.csv",
+  "status": "completed",
+  "analyst": "local-fallback",
+  "steps": [
+    "load and validate rows",
+    "describe numeric columns: units, revenue",
+    "correlate units with revenue",
+    "top values for text columns: date, region, product",
+    "bar chart of top values in product",
+    "distribution chart of units",
+    "write summary.json + summary.txt"
+  ],
+  "outputs": [
+    "chart_1.svg",
+    "chart_2.svg",
+    "summary.json",
+    "summary.txt"
+  ],
+  "charts": [
+    "chart_1.svg",
+    "chart_2.svg"
+  ],
+  "summary": "Analysed 49 rows.\nunits: mean 105.0204, median 108.0, range 55.0 to 150.0.\nrevenue: mean 2687.9592, median 2660.0, range 1650.0 to 3900.0.\nregion: 4 distinct values; most common: North (13), South (12), East (12).\nproduct: 3 distinct values; most common: Widget A (17), Widget B (16), Widget C (16).\nCorrelation between units and revenue: 0.6237.\n",
+  "error": "",
+  "schema": {
+    "rows": 49,
+    "columns": [
+      {
+        "name": "date",
+        "kind": "text",
+        "non_empty": 49,
+        "distinct": 49,
+        "sample": [
+          "2026-10-01",
+          "2026-10-02",
+          "2026-10-03"
+        ]
+      },
+      {
+        "name": "region",
+        "kind": "text",
+        "non_empty": 49,
+        "distinct": 4,
+        "sample": [
+          "North",
+          "North",
+          "South"
+        ]
+      },
+      {
+        "name": "product",
+        "kind": "text",
+        "non_empty": 49,
+        "distinct": 3,
+        "sample": [
+          "Widget A",
+          "Widget B",
+          "Widget A"
+        ]
+      },
+      {
+        "name": "units",
+        "kind": "numeric",
+        "non_empty": 49,
+        "distinct": 49,
+        "sample": [
+          "120",
+          "85",
+          "140"
+        ]
+      },
+      {
+        "name": "revenue",
+        "kind": "numeric",
+        "non_empty": 49,
+        "distinct": 47,
+        "sample": [
+          "2400",
+          "2550",
+          "2800"
+        ]
+      }
+    ]
+  },
+  "summary_data": {
+    "rows": 49,
+    "columns": {
+      "units": {
+        "kind": "numeric",
+        "count": 49,
+        "mean": 105.0204,
+        "median": 108.0,
+        "min": 55.0,
+        "max": 150.0
+      },
+      "revenue": {
+        "kind": "numeric",
+        "count": 49,
+        "mean": 2687.9592,
+        "median": 2660.0,
+        "min": 1650.0,
+        "max": 3900.0
+      },
+      "date": {
+        "kind": "text",
+        "count": 49,
+        "distinct": 49,
+        "top": [
+          [
+            "2026-10-01",
+            1
+          ],
+          [
+            "2026-10-02",
+            1
+          ],
+          [
+            "2026-10-03",
+            1
+          ],
+          [
+            "2026-10-04",
+            1
+          ],
+          [
+            "2026-10-05",
+            1
+          ]
+        ]
+      },
+      "region": {
+        "kind": "text",
+        "count": 49,
+        "distinct": 4,
+        "top": [
+          [
+            "North",
+            13
+          ],
+          [
+            "South",
+            12
+          ],
+          [
+            "East",
+            12
+          ],
+          [
+            "West",
+            12
+          ]
+        ]
+      },
+      "product": {
+        "kind": "text",
+        "count": 49,
+        "distinct": 3,
+        "top": [
+          [
+            "Widget A",
+            17
+          ],
+          [
+            "Widget B",
+            16
+          ],
+          [
+            "Widget C",
+            16
+          ]
+        ]
+      }
+    },
+    "notes": [
+      "Analysed 49 rows.",
+      "units: mean 105.0204, median 108.0, range 55.0 to 150.0.",
+      "revenue: mean 2687.9592, median 2660.0, range 1650.0 to 3900.0.",
+      "region: 4 distinct values; most common: North (13), South (12), East (12).",
+      "product: 3 distinct values; most common: Widget A (17), Widget B (16), Widget C (16).",
+      "Correlation between units and revenue: 0.6237."
+    ],
+    "correlation": {
+      "columns": [
+        "units",
+        "revenue"
+      ],
+      "pearson": 0.6237
+    }
+  },
+  "jail_stdout": "Analysed 49 rows.\nunits: mean 105.0204, median 108.0, range 55.0 to 150.0.\nrevenue: mean 2687.9592, median 2660.0, range 1650.0 to 3900.0.\nregion: 4 distinct values; most common: North (13), South (12), East (12).\nproduct: 3 distinct values; most common: Widget A (17), Widget B (16), Widget C (16).\nCorrelation between units and revenue: 0.6237.\n",
+  "duration_s": 0.09
+}

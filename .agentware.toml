@@ -1,0 +1,2 @@
+track = "Developer Workflow"
+pitch = "A containment-first CSV analyst: upload a CSV, the agent plans, writes code, runs it in a jailed sandbox, self-heals, and reports charts + summary — with policy gate, kill switch and audit trail."
